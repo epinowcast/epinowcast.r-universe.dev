@@ -28,5 +28,10 @@
     "url": "https://github.com/epinowcast/baselinenowcast",
     "branch" : "*release",
     "display_website": true
+  },
+  {
+    "package": "chronodist",
+    "url": "https://github.com/epinowcast/chronodist",
+    "display_website": true
   }
 ]
