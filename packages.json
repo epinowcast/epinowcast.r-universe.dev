@@ -30,8 +30,8 @@
     "display_website": true
   },
   {
-    "package": "chronodist",
-    "url": "https://github.com/epinowcast/chronodist",
+    "package": "epidisttree",
+    "url": "https://github.com/epinowcast/epidisttree",
     "display_website": true
   }
 ]
